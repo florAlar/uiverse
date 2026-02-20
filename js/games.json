@@ -1,0 +1,361 @@
+[
+ 
+  {
+    "id": "3498",
+    "name": "The Witcher 3: Wild Hunt",
+    "background_image": "https://cdn.cloudflare.steamstatic.com/steam/apps/292030/header.jpg",
+    "category": "rpg",
+    "genres": [{ "name": "Rol" }, { "name": "Aventura" }],
+    "href": "html/game.html",
+    "released": "2015-05-18"
+  },
+  {
+    "id": "3328",
+    "name": "Celeste",
+    "background_image": "https://cdn.cloudflare.steamstatic.com/steam/apps/504230/header.jpg",
+    "category": "arcade",
+    "genres": [{ "name": "Arcade" }, { "name": "Independientes" }],
+    "href": "html/game.html",
+    "released": "2018-01-25"
+  },
+  {
+    "id": "4200",
+    "name": "DOOM Eternal",
+    "background_image": "https://cdn.cloudflare.steamstatic.com/steam/apps/782330/header.jpg",
+    "category": "shooter",
+    "genres": [{ "name": "Disparos" }, { "name": "Acción" }],
+    "href": "html/game.html",
+    "released": "2020-03-20"
+  },
+  {
+    "id": "4291",
+    "name": "Hollow Knight",
+    "background_image": "https://cdn.cloudflare.steamstatic.com/steam/apps/367520/header.jpg",
+    "category": "indie",
+    "genres": [{ "name": "Independientes" }, { "name": "Aventura" }],
+    "href": "html/game.html",
+    "released": "2017-02-24"
+  },
+  {
+    "id": "5286",
+    "name": "Grand Theft Auto V",
+    "background_image": "https://cdn.cloudflare.steamstatic.com/steam/apps/271590/header.jpg",
+    "category": "action",
+    "genres": [{ "name": "Acción" }, { "name": "Aventura" }],
+    "href": "html/game.html",
+    "released": "2015-04-14"
+  },
+  {
+    "id": "13536",
+    "name": "Subnautica",
+    "background_image": "https://cdn.cloudflare.steamstatic.com/steam/apps/264710/header.jpg",
+    "category": "adventure",
+    "genres": [{ "name": "Aventura" }],
+    "href": "html/game.html",
+    "released": "2018-01-23"
+  },
+  {
+    "id": "12020",
+    "name": "Elden Ring",
+    "background_image": "https://cdn.cloudflare.steamstatic.com/steam/apps/1245620/header.jpg",
+    "category": "rpg",
+    "genres": [{ "name": "Rol" }, { "name": "Acción" }],
+    "href": "html/game.html",
+    "released": "2022-02-25"
+  },
+  {
+    "id": "5679",
+    "name": "Cuphead",
+    "background_image": "https://cdn.cloudflare.steamstatic.com/steam/apps/268910/header.jpg",
+    "category": "arcade",
+    "genres": [{ "name": "Arcade" }, { "name": "Acción" }],
+    "href": "html/game.html",
+    "released": "2017-09-29"
+  },
+  {
+    "id": "28",
+    "name": "Half-Life 2",
+    "background_image": "https://cdn.cloudflare.steamstatic.com/steam/apps/220/header.jpg",
+    "category": "shooter",
+    "genres": [{ "name": "Disparos" }, { "name": "Acción" }],
+    "href": "html/game.html",
+    "released": "2004-11-16"
+  },
+  {
+    "id": "4062",
+    "name": "Stardew Valley",
+    "background_image": "https://cdn.cloudflare.steamstatic.com/steam/apps/413150/header.jpg",
+    "category": "indie",
+    "genres": [{ "name": "Independientes" }, { "name": "Rol" }],
+    "href": "html/game.html",
+    "released": "2016-02-26"
+  },
+
+  {
+    "id": "58175",
+    "name": "Outer Wilds",
+    "background_image": "https://cdn.cloudflare.steamstatic.com/steam/apps/753640/header.jpg",
+    "category": "adventure",
+    "genres": [{ "name": "Aventura" }, { "name": "Independientes" }],
+    "href": "html/game.html",
+    "released": "2020-06-18"
+  },
+  {
+    "id": "1030",
+    "name": "Titanfall 2",
+    "background_image": "https://cdn.cloudflare.steamstatic.com/steam/apps/1237970/header.jpg",
+    "category": "shooter",
+    "genres": [{ "name": "Disparos" }],
+    "href": "html/game.html",
+    "released": "2016-10-28"
+  },
+  {
+    "id": "32",
+    "name": "Undertale",
+    "background_image": "https://cdn.cloudflare.steamstatic.com/steam/apps/391540/header.jpg",
+    "category": "indie",
+    "genres": [{ "name": "Independientes" }, { "name": "Rol" }],
+    "href": "html/game.html",
+    "released": "2015-09-15"
+  },
+  {
+    "id": "11859",
+    "name": "Warframe",
+    "background_image": "https://cdn.cloudflare.steamstatic.com/steam/apps/230410/header.jpg",
+    "category": "rpg",
+    "genres": [{ "name": "Rol" }, { "name": "Disparos" }],
+    "href": "html/game.html",
+    "released": "2013-03-25"
+  },
+  {
+    "id": "2454",
+    "name": "Hades",
+    "background_image": "https://cdn.cloudflare.steamstatic.com/steam/apps/1145360/header.jpg",
+    "category": "indie",
+    "genres": [{ "name": "Independientes" }, { "name": "Acción" }],
+    "href": "html/game.html",
+    "released": "2020-09-17"
+  },
+  {
+    "id": "422",
+    "name": "Dead Cells",
+    "background_image": "https://cdn.cloudflare.steamstatic.com/steam/apps/588650/header.jpg",
+    "category": "action",
+    "genres": [{ "name": "Acción" }, { "name": "Independientes" }],
+    "href": "html/game.html",
+    "released": "2018-08-07"
+  },
+  {
+    "id": "766",
+    "name": "Apex Legends",
+    "background_image": "https://cdn.cloudflare.steamstatic.com/steam/apps/1172470/header.jpg",
+    "category": "shooter",
+    "genres": [{ "name": "Disparos" }],
+    "href": "html/game.html",
+    "released": "2019-02-04"
+  },
+
+  {
+    "id": "29028",
+    "name": "Journey",
+    "background_image": "https://cdn.cloudflare.steamstatic.com/steam/apps/638230/header.jpg",
+    "category": "adventure",
+    "genres": [{ "name": "Aventura" }, { "name": "Independientes" }],
+    "href": "html/game.html",
+    "released": "2019-06-06"
+  },
+
+  {
+    "id": "3192",
+    "name": "Vampire Survivors",
+    "background_image": "https://cdn.cloudflare.steamstatic.com/steam/apps/1794680/header.jpg",
+    "category": "arcade",
+    "genres": [{ "name": "Arcade" }, { "name": "Independientes" }],
+    "href": "html/game.html",
+    "released": "2022-10-20"
+  },
+
+  {
+    "id": "290856",
+    "name": "Genshin Impact",
+    "background_image": "https://upload-os-bbs.hoyolab.com/upload/2020/09/28/5763170/9c2cfae35f9a63fd.jpg",
+    "category": "rpg",
+    "genres": [{ "name": "Rol" }, { "name": "Aventura" }],
+    "href": "html/game.html",
+    "released": "2020-09-28"
+  },
+
+  {
+    "id": "9882",
+    "name": "Fortnite",
+    "background_image": "https://cdn2.unrealengine.com/fortnite-homepage-social-1920x1080.jpg",
+    "category": "action",
+    "genres": [{ "name": "Acción" }, { "name": "Disparos" }],
+    "href": "html/game.html",
+    "released": "2017-07-21"
+  },
+
+  {
+    "id": "13537",
+    "name": "Firewatch",
+    "background_image": "https://cdn.cloudflare.steamstatic.com/steam/apps/383870/header.jpg",
+    "category": "adventure",
+    "genres": [{ "name": "Aventura" }, { "name": "Independientes" }],
+    "href": "html/game.html",
+    "released": "2016-02-09"
+  },
+  {
+    "id": "802",
+    "name": "Sekiro: Shadows Die Twice",
+    "background_image": "https://cdn.cloudflare.steamstatic.com/steam/apps/814380/header.jpg",
+    "category": "action",
+    "genres": [{ "name": "Acción" }, { "name": "Aventura" }],
+    "href": "html/game.html",
+    "released": "2019-03-22"
+  },
+  {
+    "id": "3439",
+    "name": "Geometry Dash",
+    "background_image": "https://cdn.cloudflare.steamstatic.com/steam/apps/322170/header.jpg",
+    "category": "arcade",
+    "genres": [{ "name": "Arcade" }],
+    "href": "html/game.html",
+    "released": "2014-12-22"
+  },
+  {
+    "id": "4286",
+    "name": "Divinity: Original Sin 2",
+    "background_image": "https://cdn.cloudflare.steamstatic.com/steam/apps/435150/header.jpg",
+    "category": "rpg",
+    "genres": [{ "name": "Rol" }],
+    "href": "html/game.html",
+    "released": "2017-09-14"
+  },
+  {
+    "id": "3070",
+    "name": "Red Dead Redemption 2",
+    "background_image": "https://cdn.cloudflare.steamstatic.com/steam/apps/1174180/header.jpg",
+    "category": "action",
+    "genres": [{ "name": "Acción" }, { "name": "Aventura" }],
+    "href": "html/game.html",
+    "released": "2019-12-05"
+  },
+  {
+    "id": "3939",
+    "name": "Brawlhalla",
+    "background_image": "https://cdn.cloudflare.steamstatic.com/steam/apps/291550/header.jpg",
+    "category": "arcade",
+    "genres": [{ "name": "Arcade" }, { "name": "Acción" }],
+    "href": "html/game.html",
+    "released": "2017-10-17"
+  },
+  {
+    "id": "41494",
+    "name": "Fall Guys",
+    "background_image": "https://cdn.cloudflare.steamstatic.com/steam/apps/1097150/header.jpg",
+    "category": "arcade",
+    "genres": [{ "name": "Arcade" }],
+    "href": "html/game.html",
+    "released": "2020-08-04"
+  },
+  {
+    "id": "10213",
+    "name": "Life is Strange",
+    "background_image": "https://cdn.cloudflare.steamstatic.com/steam/apps/319630/header.jpg",
+    "category": "adventure",
+    "genres": [{ "name": "Aventura" }],
+    "href": "html/game.html",
+    "released": "2015-01-30"
+  },
+  {
+    "id": "4459",
+    "name": "Sonic Mania",
+    "background_image": "https://cdn.cloudflare.steamstatic.com/steam/apps/584400/header.jpg",
+    "category": "arcade",
+    "genres": [{ "name": "Arcade" }, { "name": "Acción" }],
+    "href": "html/game.html",
+    "released": "2017-08-29"
+  },
+  {
+    "id": "3272",
+    "name": "Dark Souls III",
+    "background_image": "https://cdn.cloudflare.steamstatic.com/steam/apps/374320/header.jpg",
+    "category": "rpg",
+    "genres": [{ "name": "Rol" }, { "name": "Acción" }],
+    "href": "html/game.html",
+    "released": "2016-04-12"
+  },
+  {
+    "id": "278",
+    "name": "Terraria",
+    "background_image": "https://cdn.cloudflare.steamstatic.com/steam/apps/105600/header.jpg",
+    "category": "indie",
+    "genres": [{ "name": "Independientes" }, { "name": "Aventura" }],
+    "href": "html/game.html",
+    "released": "2011-05-16"
+  },
+  {
+    "id": "7689",
+    "name": "Battlefield 1",
+    "background_image": "https://cdn.cloudflare.steamstatic.com/steam/apps/1238840/header.jpg",
+    "category": "shooter",
+    "genres": [{ "name": "Disparos" }],
+    "href": "html/game.html",
+    "released": "2016-10-21"
+  },
+  {
+    "id": "3287",
+    "name": "Ori and the Blind Forest",
+    "background_image": "https://cdn.cloudflare.steamstatic.com/steam/apps/261570/header.jpg",
+    "category": "indie",
+    "genres": [{ "name": "Independientes" }, { "name": "Aventura" }],
+    "href": "html/game.html",
+    "released": "2015-03-11"
+  },
+  {
+    "id": "16944",
+    "name": "Monster Hunter: World",
+    "background_image": "https://cdn.cloudflare.steamstatic.com/steam/apps/582010/header.jpg",
+    "category": "action",
+    "genres": [{ "name": "Acción" }, { "name": "Rol" }],
+    "href": "html/game.html",
+    "released": "2018-08-09"
+  },
+  {
+    "id": "416",
+    "name": "Counter-Strike 2",
+    "background_image": "https://cdn.cloudflare.steamstatic.com/steam/apps/730/header.jpg",
+    "category": "shooter",
+    "genres": [{ "name": "Disparos" }],
+    "href": "html/game.html",
+    "released": "2023-09-27"
+  },
+  {
+    "id": "17822",
+    "name": "Super Meat Boy",
+    "background_image": "https://cdn.cloudflare.steamstatic.com/steam/apps/40800/header.jpg",
+    "category": "arcade",
+    "genres": [{ "name": "Arcade" }, { "name": "Independientes" }],
+    "href": "html/game.html",
+    "released": "2010-10-20"
+  },
+  {
+    "id": "11973",
+    "name": "Inside",
+    "background_image": "https://cdn.cloudflare.steamstatic.com/steam/apps/304430/header.jpg",
+    "category": "indie",
+    "genres": [{ "name": "Independientes" }, { "name": "Aventura" }],
+    "href": "html/game.html",
+    "released": "2016-07-07"
+  },
+  {
+    "id": "19103",
+    "name": "Loop Hero",
+    "background_image": "https://cdn.cloudflare.steamstatic.com/steam/apps/1282730/header.jpg",
+    "category": "rpg",
+    "genres": [{ "name": "Rol" }, { "name": "Independientes" }],
+    "href": "html/game.html",
+    "released": "2021-03-04"
+  }
+]
+

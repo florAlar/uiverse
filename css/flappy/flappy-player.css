@@ -1,0 +1,38 @@
+
+#dragon, #dragonPlayer{
+    width: 60px;
+    height: 45px;
+    background: url('../../assets/img/flappy/sprites/batSprite1.png') left center;
+    background-size: auto 100%;
+    animation: fly 0.4s steps(4) infinite;
+    position: absolute;
+    left: 100px;
+   
+}
+
+#dragonPlayer.show-hitbox::after {
+    content: '';
+    position: absolute;
+    width: 70%;
+    height: 70%;
+    top: 15%;
+    left: 15%;
+    border: 2px solid red;
+    border-radius: 50%;
+    pointer-events: none;
+    box-sizing: border-box;
+}
+
+@keyframes fly {
+    0%{ background-position: 0px;}
+    100%{ background-position: -740px; }
+}
+
+/* Efecto grow */
+#dragonPlayer.grown {
+    transform: scale(2);
+    transform-origin: left top;
+    transition: transform 0.1s;
+    filter: hue-rotate(320deg) saturate(1.5);
+}
+

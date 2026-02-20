@@ -1,0 +1,37 @@
+/* Contenedor de tuberías */
+#pipes-container {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 40;
+    pointer-events: none;
+}
+
+/* Contenedor individual de cada par de tuber�as */
+.pipe-pair {
+    position: absolute;
+    width: 64px;
+    height: 100%;
+    z-index: 40;
+}
+
+/* Tubería superior */
+.pipe-top {
+    position: absolute;
+    top: 0;
+    width: 74px;
+    background: url('../../assets/img/flappy/sprites/pipes101.png') center bottom no-repeat;
+    background-size: 74px auto;
+    filter: brightness(0.8);
+}
+
+/* Tubería inferior */
+.pipe-bottom {
+    position: absolute;
+    width: 74px;
+    background: url('../../assets/img/flappy/sprites/pipes111.png') center top no-repeat;
+    background-size: 74px auto;
+    filter: brightness(0.8);
+}
